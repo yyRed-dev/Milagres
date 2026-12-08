@@ -6,4 +6,4 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "milagres"
-database_id = "COLE_AQUI_O_ID_DO_BANCO"
+database_id = "d2f742e8-b7d3-45c1-b871-ae7bee7f28ec"
