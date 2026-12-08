@@ -1,0 +1,3 @@
+# Copie este arquivo para ".dev.vars" para testar no seu computador.
+# O ".dev.vars" NÃO vai para o GitHub (está no .gitignore).
+ADMIN_SENHA=troque-esta-senha

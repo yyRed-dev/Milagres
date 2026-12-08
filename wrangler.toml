@@ -1,0 +1,9 @@
+# Configuração do projeto na Cloudflare Pages
+name = "milagres"
+pages_build_output_dir = "public"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "milagres"
+database_id = "COLE_AQUI_O_ID_DO_BANCO"

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Milagres · Resultados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-admin">
+  <div class="admin">
+
+    <section id="tela-login" class="login">
+      <h1>Milagres</h1>
+      <p class="sub">Área restrita · resultados da votação</p>
+      <form id="form-login" class="cartao">
+        <label class="so-leitor" for="senha">Senha</label>
+        <input id="senha" type="password" placeholder="Senha" autocomplete="current-password" required>
+        <button class="botao" type="submit">Entrar</button>
+        <p class="erro" id="erro-login" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="tela-painel" hidden>
+      <h1>Resultados</h1>
+      <p class="sub" id="status-painel">Carregando…</p>
+
+      <div class="cartao">
+        <div class="resumo">
+          <div><strong id="num-rodada">–</strong>rodada atual</div>
+          <div><strong id="num-votos">–</strong>votos nesta rodada</div>
+        </div>
+      </div>
+
+      <div class="cartao">
+        <h2>Votos da rodada</h2>
+        <div id="lista-pessoas"></div>
+        <p style="font-size:13px;opacity:.65;margin:14px 0 0">A chave liga ou desliga a pessoa na página principal. Desligada = presente já aberto, não recebe votos.</p>
+      </div>
+
+      <div class="cartao">
+        <h2>Encerrar rodada</h2>
+        <p style="margin:0 0 14px;opacity:.8" id="texto-encerrar"></p>
+        <div class="acoes-admin">
+          <button class="botao" type="button" id="btn-encerrar-vencedor">Encerrar e desligar o vencedor</button>
+          <button class="botao secundario" type="button" id="btn-encerrar">Só começar nova rodada</button>
+        </div>
+      </div>
+
+      <div class="cartao historico">
+        <h2>Rodadas anteriores</h2>
+        <div id="historico"></div>
+      </div>
+
+      <div class="acoes-admin">
+        <button class="botao secundario" type="button" id="btn-atualizar">Atualizar agora</button>
+        <button class="botao secundario" type="button" id="btn-sair">Sair</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

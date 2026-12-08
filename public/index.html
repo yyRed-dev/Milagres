@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milagres</title>
+  <meta name="description" content="Escolha qual presente será aberto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="imgs/fundo.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-votacao">
+  <div id="fundo-borrado" aria-hidden="true"></div>
+
+  <main id="palco" aria-label="Cena de Natal">
+    <div id="cena">
+      <img id="fundo" alt="" draggable="false">
+      <canvas id="neve" aria-hidden="true"></canvas>
+      <div id="pessoas"></div>
+    </div>
+    <div id="dica" role="status"></div>
+  </main>
+
+  <div id="girar" aria-hidden="true">📱↻ Gire o celular para ver melhor</div>
+
+  <aside id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-titulo" hidden>
+    <button class="popup-fechar" type="button" aria-label="Fechar">×</button>
+    <div class="popup-conteudo"></div>
+  </aside>
+
+  <button id="botao-som" type="button" aria-label="Desligar som" hidden>🔊</button>
+
+  <div id="entrada">
+    <div class="entrada-caixa">
+      <h1><img class="logo" src="imgs/logo.webp" alt="Milagres"></h1>
+      <p>Cada um trouxe um presente.<br>Você escolhe qual será aberto.</p>
+      <button id="botao-entrar" type="button" disabled>Carregando…</button>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/neve.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
